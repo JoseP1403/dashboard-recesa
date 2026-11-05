@@ -17,7 +17,8 @@
     "Jul26",
     "Ago26",
     "Sep26",
-    "Oct26"
+    "Oct26",
+    "Nov26"
   ],
   "fullLabels": [
     "Mayo 2025",
@@ -37,7 +38,8 @@
     "Julio 2026",
     "Agosto 2026",
     "Septiembre 2026",
-    "Octubre 2026"
+    "Octubre 2026",
+    "Noviembre 2026"
   ],
   "totals": [
     1090269.23,
@@ -57,7 +59,8 @@
     755488.58,
     348370.04,
     545992.87,
-    499392.71
+    499392.71,
+    62543.8
   ],
   "units": [
     182456,
@@ -77,7 +80,8 @@
     47276,
     420590,
     42577,
-    43768
+    43768,
+    9214
   ],
   "vendedores": [
     "Allan",
@@ -102,7 +106,8 @@
       255873.01,
       150123.46,
       234514.08,
-      227163.6
+      227163.6,
+      29741.85
     ],
     "Fabiola": [
       955469.19,
@@ -122,41 +127,42 @@
       499615.57,
       198246.58,
       311478.79,
-      272229.11
+      272229.11,
+      32801.95
     ]
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3435985.51,
-      "units": 42086,
+      "total": 3465727.36,
+      "units": 42158,
       "pct": 42.9,
       "topCategory": "HOJAS",
-      "avgPrice": 270.78
+      "avgPrice": 272.27
     },
     "Fabiola": {
-      "total": 4575069.83,
-      "units": 1439819,
+      "total": 4607871.78,
+      "units": 1448962,
       "pct": 57.1,
       "topCategory": "PERNO ESTRUCTURAL",
-      "avgPrice": 39.22
+      "avgPrice": 38.69
     }
   },
   "vendedorCategories": {
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1754965.24,
-        "units": 5042
+        "total": 1766280.74,
+        "units": 5076
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 697884.24,
-        "units": 32272
+        "total": 702114.59,
+        "units": 32304
       },
       {
         "name": "RESORTAJE",
-        "total": 535572.09,
-        "units": 256
+        "total": 549768.09,
+        "units": 260
       },
       {
         "name": "LAÑA",
@@ -187,13 +193,13 @@
     "Fabiola": [
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 2116862.7,
-        "units": 36759
+        "total": 2137953.33,
+        "units": 37110
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 1955003.2,
-        "units": 1278924
+        "total": 1966714.52,
+        "units": 1287716
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
@@ -222,15 +228,15 @@
       }
     ]
   },
-  "grandTotal": 8011055.34,
-  "grandUnits": 1481905,
+  "grandTotal": 8073599.14,
+  "grandUnits": 1491119,
   "avgPrice": 5.41,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1311196,
+  "topCategoryUnits": 1320020,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 2172857.36
+      "val": 2193947.99
     },
     {
       "name": "TOR. HEX. A325 3/4 X 2.1/2",
@@ -238,7 +244,7 @@
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 198150.42
+      "val": 198621.46
     },
     {
       "name": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
@@ -246,7 +252,7 @@
     },
     {
       "name": "RESORTE C TRA 10HN (3.1/2 X 5/8 X 22 X 22)",
-      "val": 106600.0
+      "val": 114800.0
     },
     {
       "name": "ELECTRODO 7018 1/8  (X LIBRA)",
@@ -254,7 +260,7 @@
     },
     {
       "name": "TUERCA HEX. A325 1\"",
-      "val": 91423.81
+      "val": 91718.21
     },
     {
       "name": "HIERRO 1 X 4 X 8 (LAMINA)",
@@ -513,9 +519,23 @@
       "topValueTotal": 189937.68,
       "topUnitsProduct": "ROLDANA GALVANIZADA 5/16",
       "topUnitsQty": 6740
+    },
+    {
+      "month": "Noviembre 2026",
+      "total": 62543.8,
+      "units": 9214,
+      "daily": 2084.79,
+      "byVendor": {
+        "Allan": 29741.85,
+        "Fabiola": 32801.95
+      },
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 21090.63,
+      "topUnitsProduct": "TORNILLO POLSER P/BROCA 1/4 X 1.1/2",
+      "topUnitsQty": 3000
     }
   ],
   "bestMonth": "Mayo 2025",
   "bestTotal": 1090269.23,
-  "periodLabel": "Mayo 2025 – Octubre 2026"
+  "periodLabel": "Mayo 2025 – Noviembre 2026"
 }
