@@ -60,7 +60,7 @@
     348370.04,
     545992.87,
     499392.71,
-    62543.8
+    149051.08
   ],
   "units": [
     182456,
@@ -81,7 +81,7 @@
     420590,
     42577,
     43768,
-    9214
+    13971
   ],
   "vendedores": [
     "Allan",
@@ -107,7 +107,7 @@
       150123.46,
       234514.08,
       227163.6,
-      29741.85
+      86139.84
     ],
     "Fabiola": [
       955469.19,
@@ -128,56 +128,56 @@
       198246.58,
       311478.79,
       272229.11,
-      32801.95
+      62911.24
     ]
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3465727.36,
-      "units": 42158,
-      "pct": 42.9,
+      "total": 3522125.35,
+      "units": 43456,
+      "pct": 43.2,
       "topCategory": "HOJAS",
-      "avgPrice": 272.27
+      "avgPrice": 272.59
     },
     "Fabiola": {
-      "total": 4607871.78,
-      "units": 1448962,
-      "pct": 57.1,
+      "total": 4637981.07,
+      "units": 1452421,
+      "pct": 56.8,
       "topCategory": "PERNO ESTRUCTURAL",
-      "avgPrice": 38.69
+      "avgPrice": 39.03
     }
   },
   "vendedorCategories": {
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1766280.74,
-        "units": 5076
+        "total": 1790197.32,
+        "units": 5153
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 702114.59,
-        "units": 32304
+        "total": 721034.93,
+        "units": 33470
       },
       {
         "name": "RESORTAJE",
-        "total": 549768.09,
-        "units": 260
+        "total": 560916.87,
+        "units": 266
       },
       {
         "name": "LAÑA",
-        "total": 308522.72,
-        "units": 3193
+        "total": 310291.57,
+        "units": 3225
       },
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 75132.22,
-        "units": 905
+        "total": 75622.94,
+        "units": 921
       },
       {
         "name": "PERNO",
-        "total": 60916.84,
-        "units": 408
+        "total": 61069.56,
+        "units": 409
       },
       {
         "name": "BALANCIN",
@@ -193,13 +193,13 @@
     "Fabiola": [
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 2137953.33,
-        "units": 37110
+        "total": 2155498.11,
+        "units": 37604
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 1966714.52,
-        "units": 1287716
+        "total": 1976264.96,
+        "units": 1290651
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
@@ -213,8 +213,8 @@
       },
       {
         "name": "LAÑA",
-        "total": 29258.67,
-        "units": 264
+        "total": 32272.74,
+        "units": 294
       },
       {
         "name": "HOJAS",
@@ -228,23 +228,23 @@
       }
     ]
   },
-  "grandTotal": 8073599.14,
-  "grandUnits": 1491119,
-  "avgPrice": 5.41,
+  "grandTotal": 8160106.42,
+  "grandUnits": 1495876,
+  "avgPrice": 5.46,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1320020,
+  "topCategoryUnits": 1324122,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 2193947.99
+      "val": 2211983.49
     },
     {
       "name": "TOR. HEX. A325 3/4 X 2.1/2",
-      "val": 437624.4
+      "val": 440005.2
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 198621.46
+      "val": 199891.22
     },
     {
       "name": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
@@ -260,7 +260,7 @@
     },
     {
       "name": "TUERCA HEX. A325 1\"",
-      "val": 91718.21
+      "val": 91865.09
     },
     {
       "name": "HIERRO 1 X 4 X 8 (LAMINA)",
@@ -522,15 +522,15 @@
     },
     {
       "month": "Noviembre 2026",
-      "total": 62543.8,
-      "units": 9214,
-      "daily": 2084.79,
+      "total": 149051.08,
+      "units": 13971,
+      "daily": 4968.37,
       "byVendor": {
-        "Allan": 29741.85,
-        "Fabiola": 32801.95
+        "Allan": 86139.84,
+        "Fabiola": 62911.24
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 21090.63,
+      "topValueTotal": 39126.13,
       "topUnitsProduct": "TORNILLO POLSER P/BROCA 1/4 X 1.1/2",
       "topUnitsQty": 3000
     }
