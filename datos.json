@@ -60,7 +60,7 @@
     348370.04,
     545992.87,
     499392.71,
-    149051.08
+    197515.81
   ],
   "units": [
     182456,
@@ -81,7 +81,7 @@
     420590,
     42577,
     43768,
-    13971
+    27581
   ],
   "vendedores": [
     "Allan",
@@ -107,7 +107,7 @@
       150123.46,
       234514.08,
       227163.6,
-      86139.84
+      111670.75
     ],
     "Fabiola": [
       955469.19,
@@ -128,36 +128,36 @@
       198246.58,
       311478.79,
       272229.11,
-      62911.24
+      85845.06
     ]
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3522125.35,
-      "units": 43456,
+      "total": 3547656.26,
+      "units": 44342,
       "pct": 43.2,
       "topCategory": "HOJAS",
-      "avgPrice": 272.59
+      "avgPrice": 272.15
     },
     "Fabiola": {
-      "total": 4637981.07,
-      "units": 1452421,
+      "total": 4660914.89,
+      "units": 1465144,
       "pct": 56.8,
       "topCategory": "PERNO ESTRUCTURAL",
-      "avgPrice": 39.03
+      "avgPrice": 39.34
     }
   },
   "vendedorCategories": {
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1790197.32,
-        "units": 5153
+        "total": 1801943.21,
+        "units": 5179
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 721034.93,
-        "units": 33470
+        "total": 727787.25,
+        "units": 34292
       },
       {
         "name": "RESORTAJE",
@@ -166,8 +166,8 @@
       },
       {
         "name": "LAÑA",
-        "total": 310291.57,
-        "units": 3225
+        "total": 317324.27,
+        "units": 3265
       },
       {
         "name": "PERNO ESTRUCTURAL",
@@ -193,13 +193,13 @@
     "Fabiola": [
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 2155498.11,
-        "units": 37604
+        "total": 2160839.31,
+        "units": 37636
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 1976264.96,
-        "units": 1290651
+        "total": 1992442.78,
+        "units": 1303330
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
@@ -223,20 +223,20 @@
       },
       {
         "name": "PERNO",
-        "total": 9741.99,
-        "units": 806
+        "total": 11156.79,
+        "units": 818
       }
     ]
   },
-  "grandTotal": 8160106.42,
-  "grandUnits": 1495876,
-  "avgPrice": 5.46,
+  "grandTotal": 8208571.15,
+  "grandUnits": 1509486,
+  "avgPrice": 5.44,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1324122,
+  "topCategoryUnits": 1337622,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 2211983.49
+      "val": 2217324.69
     },
     {
       "name": "TOR. HEX. A325 3/4 X 2.1/2",
@@ -522,17 +522,17 @@
     },
     {
       "month": "Noviembre 2026",
-      "total": 149051.08,
-      "units": 13971,
-      "daily": 4968.37,
+      "total": 197515.81,
+      "units": 27581,
+      "daily": 6583.86,
       "byVendor": {
-        "Allan": 86139.84,
-        "Fabiola": 62911.24
+        "Allan": 111670.75,
+        "Fabiola": 85845.06
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 39126.13,
-      "topUnitsProduct": "TORNILLO POLSER P/BROCA 1/4 X 1.1/2",
-      "topUnitsQty": 3000
+      "topValueTotal": 44467.33,
+      "topUnitsProduct": "TORNILLO LAMINA C/REDONDA PHILLIPS 10 X 3/4",
+      "topUnitsQty": 4000
     }
   ],
   "bestMonth": "Mayo 2025",
