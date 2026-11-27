@@ -42,46 +42,46 @@
     "Noviembre 2026"
   ],
   "totals": [
-    316185.04,
-    199742.56,
-    413848.68,
-    250528.46,
-    192015.4,
-    252653.9,
-    155660.39,
-    163029.84,
-    242230.68,
-    318267.19,
-    257519.37,
-    237195.21,
-    228588.18,
-    236107.46,
-    298987.01,
-    569568.46,
-    274756.08,
-    268920.6,
-    191700.96
+    1090269.23,
+    291359.67,
+    767711.35,
+    300299.4,
+    383281.32,
+    303203.25,
+    225075.2,
+    329136.48,
+    348112.35,
+    331470.07,
+    391306.45,
+    313013.21,
+    357655.06,
+    429918.1,
+    755488.58,
+    348370.04,
+    545992.87,
+    499392.71,
+    279566.27
   ],
   "units": [
-    956541,
-    111828,
-    593892,
-    82191,
-    230501,
-    98791,
-    102960,
-    191693,
-    143817,
-    142459,
-    168204,
-    111450,
-    151700,
-    239908,
-    503778,
-    199392,
-    313814,
-    274240,
-    120033
+    182456,
+    20211,
+    240029,
+    32420,
+    39235,
+    48242,
+    33545,
+    25586,
+    37935,
+    129256,
+    34417,
+    35632,
+    22633,
+    46097,
+    47276,
+    420590,
+    42577,
+    43768,
+    32168
   ],
   "vendedores": [
     "Allan",
@@ -110,40 +110,40 @@
       162686.96
     ],
     "Fabiola": [
-      181385.0,
-      17235.0,
-      238130.0,
-      30934.0,
-      37852.0,
-      43693.0,
-      30901.0,
-      22621.0,
-      36173.0,
-      127488.0,
-      30937.0,
-      34276.0,
-      21026.0,
-      42610.0,
-      43114.0,
-      419445.0,
-      40242.0,
-      41757.0,
-      29014.0
+      955469.19,
+      108852.11,
+      591992.67,
+      80704.94,
+      229117.92,
+      94242.35,
+      100315.81,
+      188727.64,
+      142054.67,
+      140690.88,
+      164724.08,
+      110094.0,
+      150092.88,
+      236420.64,
+      499615.57,
+      198246.58,
+      311478.79,
+      272229.11,
+      116879.31
     ]
   },
   "vendedorSummary": {
     "Allan": {
       "total": 3598672.47,
       "units": 45240,
-      "pct": 71.0,
+      "pct": 43.4,
       "topCategory": "HOJAS",
       "avgPrice": 272.27
     },
     "Fabiola": {
-      "total": 1468833.0,
-      "units": 4691949,
-      "pct": 29.0,
-      "topCategory": "TORNILLO CENTRO",
+      "total": 4691949.14,
+      "units": 1468833,
+      "pct": 56.6,
+      "topCategory": "PERNO ESTRUCTURAL",
       "avgPrice": 42.28
     }
   },
@@ -192,350 +192,350 @@
     ],
     "Fabiola": [
       {
+        "name": "PERNO ESTRUCTURAL",
+        "total": 2169058.53,
+        "units": 38144
+      },
+      {
         "name": "TORNILLO CENTRO",
-        "total": 1306511.0,
-        "units": 2015258
+        "total": 2015257.81,
+        "units": 1306511
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
-        "total": 122951.0,
-        "units": 323562
-      },
-      {
-        "name": "PERNO ESTRUCTURAL",
-        "total": 38144.0,
-        "units": 2169059
-      },
-      {
-        "name": "PERNO",
-        "total": 818.0,
-        "units": 11157
-      },
-      {
-        "name": "LAÑA",
-        "total": 294.0,
-        "units": 32273
-      },
-      {
-        "name": "HOJAS",
-        "total": 92.0,
-        "units": 12332
+        "total": 323561.73,
+        "units": 122951
       },
       {
         "name": "SIN CATEGORIA",
-        "total": 23.0,
-        "units": 128310
+        "total": 128310.0,
+        "units": 23
+      },
+      {
+        "name": "LAÑA",
+        "total": 32272.74,
+        "units": 294
+      },
+      {
+        "name": "HOJAS",
+        "total": 12331.54,
+        "units": 92
+      },
+      {
+        "name": "PERNO",
+        "total": 11156.79,
+        "units": 818
       }
     ]
   },
-  "grandTotal": 5067505.47,
-  "grandUnits": 4737192,
-  "avgPrice": 1.07,
-  "topCategory": "PERNO ESTRUCTURAL",
-  "topCategoryUnits": 2170106,
+  "grandTotal": 8290621.61,
+  "grandUnits": 1514073,
+  "avgPrice": 5.48,
+  "topCategory": "TORNILLO CENTRO",
+  "topCategoryUnits": 1341488,
   "products": [
     {
-      "name": "TORNILLO T/YESO R.F. 6 X 1",
-      "val": 250000.0
+      "name": "PERNO S/MUESTRA",
+      "val": 2230835.91
+    },
+    {
+      "name": "TOR. HEX. A325 3/4 X 2.1/2",
+      "val": 440077.2
+    },
+    {
+      "name": "TUERCA HEX. A325 3/4",
+      "val": 200741.54
     },
     {
       "name": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
       "val": 166079.58
     },
     {
-      "name": "TORNILLO T/YESO R.O. 8 X 1/2",
-      "val": 130500.0
-    },
-    {
       "name": "RESORTE C TRA 10HN (3.1/2 X 5/8 X 22 X 22)",
       "val": 114800.0
     },
     {
-      "name": "PERNO S/MUESTRA",
-      "val": 100433.26
+      "name": "ELECTRODO 7018 1/8  (X LIBRA)",
+      "val": 95294.0
     },
     {
-      "name": "TOYOTA HILUX 90 4WD TRA 1a C/J",
-      "val": 81842.85
+      "name": "TUERCA HEX. A325 1\"",
+      "val": 92785.09
     },
     {
-      "name": "TOYOTA HILUX 90 4WD TRA 2a C/J",
-      "val": 73253.53
-    },
-    {
-      "name": "TUERCA HEX. A325 3/4",
-      "val": 72440.68
+      "name": "HIERRO 1 X 4 X 8 (LAMINA)",
+      "val": 88900.0
     }
   ],
   "details": [
     {
       "month": "Mayo 2025",
-      "total": 316185.04,
-      "units": 956541,
-      "daily": 10199.52,
+      "total": 1090269.23,
+      "units": 182456,
+      "daily": 35169.98,
       "byVendor": {
         "Allan": 134800.04,
-        "Fabiola": 181385.0
+        "Fabiola": 955469.19
       },
-      "topValueProduct": "TUERCA HEX. A325 3/4",
-      "topValueTotal": 36382.0,
-      "topUnitsProduct": "TOR. HEX. A325 3/4 X 2.1/2",
-      "topUnitsQty": 399850
+      "topValueProduct": "TOR. HEX. A325 3/4 X 2.1/2",
+      "topValueTotal": 399850.0,
+      "topUnitsProduct": "TUERCA HEX. A325 3/4",
+      "topUnitsQty": 36382
     },
     {
       "month": "Junio 2025",
-      "total": 199742.56,
-      "units": 111828,
-      "daily": 6658.09,
+      "total": 291359.67,
+      "units": 20211,
+      "daily": 9711.99,
       "byVendor": {
         "Allan": 182507.56,
-        "Fabiola": 17235.0
+        "Fabiola": 108852.11
       },
-      "topValueProduct": "NEWAY TS-5600 1a 31X31 5X1 AGUJERO EN PUNTAS",
-      "topValueTotal": 15000.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 55535
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 55535.36,
+      "topUnitsProduct": "TORNILLO LAMINA ACERO INOX 8 X 1/2",
+      "topUnitsQty": 5000
     },
     {
       "month": "Julio 2025",
-      "total": 413848.68,
-      "units": 593892,
-      "daily": 13349.96,
+      "total": 767711.35,
+      "units": 240029,
+      "daily": 24764.88,
       "byVendor": {
         "Allan": 175718.68,
-        "Fabiola": 238130.0
+        "Fabiola": 591992.67
       },
-      "topValueProduct": "CLAVO ACERADO TIPO Cc27 CON ROLDANA ( SIN FULMINANTE )",
-      "topValueTotal": 70000.0,
-      "topUnitsProduct": "ELECTRODO 7018 1/8  (X LIBRA)",
-      "topUnitsQty": 95294
+      "topValueProduct": "ELECTRODO 7018 1/8  (X LIBRA)",
+      "topValueTotal": 95294.0,
+      "topUnitsProduct": "CLAVO ACERADO TIPO Cc27 CON ROLDANA ( SIN FULMINANTE )",
+      "topUnitsQty": 70000
     },
     {
       "month": "Agosto 2025",
-      "total": 250528.46,
-      "units": 82191,
-      "daily": 8081.56,
+      "total": 300299.4,
+      "units": 32420,
+      "daily": 9687.08,
       "byVendor": {
         "Allan": 219594.46,
-        "Fabiola": 30934.0
+        "Fabiola": 80704.94
       },
       "topValueProduct": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
       "topValueTotal": 103623.39,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 52326
+      "topUnitsProduct": "TORNILLO POLSER P/BROCA 1/4 X 4",
+      "topUnitsQty": 3000
     },
     {
       "month": "Septiembre 2025",
-      "total": 192015.4,
-      "units": 230501,
-      "daily": 6400.51,
+      "total": 383281.32,
+      "units": 39235,
+      "daily": 12776.04,
       "byVendor": {
         "Allan": 154163.4,
-        "Fabiola": 37852.0
+        "Fabiola": 229117.92
       },
-      "topValueProduct": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
-      "topValueTotal": 11700.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 139289
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 139289.16,
+      "topUnitsProduct": "TORNILLO HEX. A325 1/2 X 1",
+      "topUnitsQty": 6020
     },
     {
       "month": "Octubre 2025",
-      "total": 252653.9,
-      "units": 98791,
-      "daily": 8150.13,
+      "total": 303203.25,
+      "units": 48242,
+      "daily": 9780.75,
       "byVendor": {
         "Allan": 208960.9,
-        "Fabiola": 43693.0
+        "Fabiola": 94242.35
       },
-      "topValueProduct": "TOYOTA HILUX 90 4WD TRA 2a C/J",
-      "topValueTotal": 7033.66,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 61593
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 65972.15,
+      "topUnitsProduct": "TORNILLO LAMINA ACERO INOX 8 X 1/2",
+      "topUnitsQty": 5000
     },
     {
       "month": "Noviembre 2025",
-      "total": 155660.39,
-      "units": 102960,
-      "daily": 5188.68,
+      "total": 225075.2,
+      "units": 33545,
+      "daily": 7502.51,
       "byVendor": {
         "Allan": 124759.39,
-        "Fabiola": 30901.0
+        "Fabiola": 100315.81
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 10324.78,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 51661
+      "topValueTotal": 61060.2,
+      "topUnitsProduct": "TORNILLO POLSER P/BROCA 1/4 X 1.1/2",
+      "topUnitsQty": 4100
     },
     {
       "month": "Diciembre 2025",
-      "total": 163029.84,
-      "units": 191693,
-      "daily": 5259.03,
+      "total": 329136.48,
+      "units": 25586,
+      "daily": 10617.31,
       "byVendor": {
         "Allan": 140408.84,
-        "Fabiola": 22621.0
+        "Fabiola": 188727.64
       },
-      "topValueProduct": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
-      "topValueTotal": 7800.0,
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 80273.46,
       "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 78947
+      "topUnitsQty": 1332
     },
     {
       "month": "Enero 2026",
-      "total": 242230.68,
-      "units": 143817,
-      "daily": 7813.89,
+      "total": 348112.35,
+      "units": 37935,
+      "daily": 11229.43,
       "byVendor": {
         "Allan": 206057.68,
-        "Fabiola": 36173.0
+        "Fabiola": 142054.67
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 8248.8,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 78977
+      "topValueTotal": 84369.5,
+      "topUnitsProduct": "ROLDANA F436 5/8",
+      "topUnitsQty": 5262
     },
     {
       "month": "Febrero 2026",
-      "total": 318267.19,
-      "units": 142459,
-      "daily": 11366.69,
+      "total": 331470.07,
+      "units": 129256,
+      "daily": 11838.22,
       "byVendor": {
         "Allan": 190779.19,
-        "Fabiola": 127488.0
+        "Fabiola": 140690.88
       },
-      "topValueProduct": "TORNILLO LAMINA C/PLANA 8 X 1/2",
-      "topValueTotal": 30000.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 44243
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 44242.56,
+      "topUnitsProduct": "TORNILLO LAMINA C/TRUS P/BROCA 8 X 3/4",
+      "topUnitsQty": 30000
     },
     {
       "month": "Marzo 2026",
-      "total": 257519.37,
-      "units": 168204,
-      "daily": 8307.08,
+      "total": 391306.45,
+      "units": 34417,
+      "daily": 12622.79,
       "byVendor": {
         "Allan": 226582.37,
-        "Fabiola": 30937.0
+        "Fabiola": 164724.08
       },
-      "topValueProduct": "LANA CUADRADA 1 1/8 X 5 1/8 X 15 1/2  CON TUERCA",
-      "topValueTotal": 31460.0,
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 79835.14,
       "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 79679
+      "topUnitsQty": 2504
     },
     {
       "month": "Abril 2026",
-      "total": 237195.21,
-      "units": 111450,
-      "daily": 7906.51,
+      "total": 313013.21,
+      "units": 35632,
+      "daily": 10433.77,
       "byVendor": {
         "Allan": 202919.21,
-        "Fabiola": 34276.0
+        "Fabiola": 110094.0
       },
-      "topValueProduct": "NEWAY TRA-3224-01",
-      "topValueTotal": 28000.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 41687
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 41687.11,
+      "topUnitsProduct": "TUERCA  HEX RO2 5/8",
+      "topUnitsQty": 2400
     },
     {
       "month": "Mayo 2026",
-      "total": 228588.18,
-      "units": 151700,
-      "daily": 7373.81,
+      "total": 357655.06,
+      "units": 22633,
+      "daily": 11537.26,
       "byVendor": {
         "Allan": 207562.18,
-        "Fabiola": 21026.0
+        "Fabiola": 150092.88
       },
-      "topValueProduct": "NEWAY TS-5600 2a 30 5X30 5 5X1 C/CHICHE",
-      "topValueTotal": 22500.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 77245
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 82021.14,
+      "topUnitsProduct": "TUERCA HEX. A325 3/4",
+      "topUnitsQty": 1620
     },
     {
       "month": "Junio 2026",
-      "total": 236107.46,
-      "units": 239908,
-      "daily": 7870.25,
+      "total": 429918.1,
+      "units": 46097,
+      "daily": 14330.6,
       "byVendor": {
         "Allan": 193497.46,
-        "Fabiola": 42610.0
+        "Fabiola": 236420.64
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 26463.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 159871
+      "topValueTotal": 181666.8,
+      "topUnitsProduct": "TUERCA HEX. A325 5/8",
+      "topUnitsQty": 8620
     },
     {
       "month": "Julio 2026",
-      "total": 298987.01,
-      "units": 503778,
-      "daily": 9644.74,
+      "total": 755488.58,
+      "units": 47276,
+      "daily": 24370.6,
       "byVendor": {
         "Allan": 255873.01,
-        "Fabiola": 43114.0
+        "Fabiola": 499615.57
       },
-      "topValueProduct": "RESORTE C STERLING 46-1752 30X30 4X1/2 R1.1/2",
-      "topValueTotal": 21011.52,
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 334310.76,
       "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 332129
+      "topUnitsQty": 4510
     },
     {
       "month": "Agosto 2026",
-      "total": 569568.46,
-      "units": 199392,
-      "daily": 18373.18,
+      "total": 348370.04,
+      "units": 420590,
+      "daily": 11237.74,
       "byVendor": {
         "Allan": 150123.46,
-        "Fabiola": 419445.0
+        "Fabiola": 198246.58
       },
-      "topValueProduct": "TORNILLO T/YESO R.F. 6 X 1",
-      "topValueTotal": 250000.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 61723
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 61723.34,
+      "topUnitsProduct": "TORNILLO T/YESO R.F. 6 X 1",
+      "topUnitsQty": 250000
     },
     {
       "month": "Septiembre 2026",
-      "total": 274756.08,
-      "units": 313814,
-      "daily": 9158.54,
+      "total": 545992.87,
+      "units": 42577,
+      "daily": 18199.76,
       "byVendor": {
         "Allan": 234514.08,
-        "Fabiola": 40242.0
+        "Fabiola": 311478.79
       },
-      "topValueProduct": "RESORTE C TRA 10HN (3.1/2 X 5/8 X 22 X 22)",
-      "topValueTotal": 53300.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 179896
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 179895.74,
+      "topUnitsProduct": "ROLDANA F436 7/8\"",
+      "topUnitsQty": 4364
     },
     {
       "month": "Octubre 2026",
-      "total": 268920.6,
-      "units": 274240,
-      "daily": 8674.86,
+      "total": 499392.71,
+      "units": 43768,
+      "daily": 16109.44,
       "byVendor": {
         "Allan": 227163.6,
-        "Fabiola": 41757.0
+        "Fabiola": 272229.11
       },
-      "topValueProduct": "RESORTE C TRA 10HN (3.1/2 X 5/8 X 22 X 22)",
-      "topValueTotal": 36900.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 186507
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 189937.68,
+      "topUnitsProduct": "ROLDANA GALVANIZADA 5/16",
+      "topUnitsQty": 6740
     },
     {
       "month": "Noviembre 2026",
-      "total": 191700.96,
-      "units": 120033,
-      "daily": 6390.03,
+      "total": 279566.27,
+      "units": 32168,
+      "daily": 9318.88,
       "byVendor": {
         "Allan": 162686.96,
-        "Fabiola": 29014.0
+        "Fabiola": 116879.31
       },
-      "topValueProduct": "RESORTE C TRA 10HN (3.1/2 X 5/8 X 22 X 22)",
-      "topValueTotal": 8200.0,
-      "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 52338
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 57978.55,
+      "topUnitsProduct": "TORNILLO LAMINA C/REDONDA PHILLIPS 8 X 3/4",
+      "topUnitsQty": 4000
     }
   ],
-  "bestMonth": "Agosto 2026",
-  "bestTotal": 569568.46,
+  "bestMonth": "Mayo 2025",
+  "bestTotal": 1090269.23,
   "periodLabel": "Mayo 2025 – Noviembre 2026"
 }
