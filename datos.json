@@ -18,7 +18,8 @@
     "Ago26",
     "Sep26",
     "Oct26",
-    "Nov26"
+    "Nov26",
+    "Dic26"
   ],
   "fullLabels": [
     "Mayo 2025",
@@ -39,7 +40,8 @@
     "Agosto 2026",
     "Septiembre 2026",
     "Octubre 2026",
-    "Noviembre 2026"
+    "Noviembre 2026",
+    "Diciembre 2026"
   ],
   "totals": [
     1090269.23,
@@ -60,7 +62,8 @@
     348370.04,
     545992.87,
     499392.71,
-    279566.27
+    322348.97,
+    12445.1
   ],
   "units": [
     182456,
@@ -81,7 +84,8 @@
     420590,
     42577,
     43768,
-    32168
+    33671,
+    802
   ],
   "vendedores": [
     "Allan",
@@ -107,7 +111,8 @@
       150123.46,
       234514.08,
       227163.6,
-      162686.96
+      179492.38,
+      5883.91
     ],
     "Fabiola": [
       955469.19,
@@ -128,36 +133,37 @@
       198246.58,
       311478.79,
       272229.11,
-      116879.31
+      142856.59,
+      6561.19
     ]
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3598672.47,
-      "units": 45240,
+      "total": 3621361.8,
+      "units": 45406,
       "pct": 43.4,
       "topCategory": "HOJAS",
-      "avgPrice": 272.27
+      "avgPrice": 271.88
     },
     "Fabiola": {
-      "total": 4691949.14,
-      "units": 1468833,
+      "total": 4724487.61,
+      "units": 1470972,
       "pct": 56.6,
       "topCategory": "PERNO ESTRUCTURAL",
-      "avgPrice": 42.28
+      "avgPrice": 41.96
     }
   },
   "vendedorCategories": {
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1820445.83,
-        "units": 5226
+        "total": 1835345.97,
+        "units": 5286
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 742730.1,
-        "units": 34978
+        "total": 748566.89,
+        "units": 35070
       },
       {
         "name": "RESORTAJE",
@@ -166,8 +172,8 @@
       },
       {
         "name": "LAÑA",
-        "total": 322400.78,
-        "units": 3297
+        "total": 322615.18,
+        "units": 3299
       },
       {
         "name": "PERNO ESTRUCTURAL",
@@ -176,8 +182,8 @@
       },
       {
         "name": "PERNO",
-        "total": 61175.85,
-        "units": 412
+        "total": 62913.85,
+        "units": 424
       },
       {
         "name": "BALANCIN",
@@ -193,13 +199,13 @@
     "Fabiola": [
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 2169058.53,
-        "units": 38144
+        "total": 2195938.79,
+        "units": 38698
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 2015257.81,
-        "units": 1306511
+        "total": 2020204.48,
+        "units": 1308078
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
@@ -223,20 +229,20 @@
       },
       {
         "name": "PERNO",
-        "total": 11156.79,
-        "units": 818
+        "total": 11868.33,
+        "units": 836
       }
     ]
   },
-  "grandTotal": 8290621.61,
-  "grandUnits": 1514073,
-  "avgPrice": 5.48,
+  "grandTotal": 8345849.41,
+  "grandUnits": 1516378,
+  "avgPrice": 5.5,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1341488,
+  "topCategoryUnits": 1343148,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 2230835.91
+      "val": 2257716.17
     },
     {
       "name": "TOR. HEX. A325 3/4 X 2.1/2",
@@ -244,7 +250,7 @@
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 200741.54
+      "val": 201006.5
     },
     {
       "name": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
@@ -260,7 +266,7 @@
     },
     {
       "name": "TUERCA HEX. A325 1\"",
-      "val": 92785.09
+      "val": 93576.29
     },
     {
       "name": "HIERRO 1 X 4 X 8 (LAMINA)",
@@ -522,20 +528,34 @@
     },
     {
       "month": "Noviembre 2026",
-      "total": 279566.27,
-      "units": 32168,
-      "daily": 9318.88,
+      "total": 322348.97,
+      "units": 33671,
+      "daily": 10744.97,
       "byVendor": {
-        "Allan": 162686.96,
-        "Fabiola": 116879.31
+        "Allan": 179492.38,
+        "Fabiola": 142856.59
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 57978.55,
-      "topUnitsProduct": "TORNILLO LAMINA C/REDONDA PHILLIPS 8 X 3/4",
+      "topValueTotal": 81237.69,
+      "topUnitsProduct": "TORNILLO LAMINA C/REDONDA PHILLIPS 10 X 3/4",
       "topUnitsQty": 4000
+    },
+    {
+      "month": "Diciembre 2026",
+      "total": 12445.1,
+      "units": 802,
+      "daily": 401.45,
+      "byVendor": {
+        "Allan": 5883.91,
+        "Fabiola": 6561.19
+      },
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 3621.12,
+      "topUnitsProduct": "PERNO S/MUESTRA",
+      "topUnitsQty": 180
     }
   ],
   "bestMonth": "Mayo 2025",
   "bestTotal": 1090269.23,
-  "periodLabel": "Mayo 2025 – Noviembre 2026"
+  "periodLabel": "Mayo 2025 – Diciembre 2026"
 }
