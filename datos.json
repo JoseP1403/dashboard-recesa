@@ -63,7 +63,7 @@
     545992.87,
     499392.71,
     322348.97,
-    241834.81
+    258901.38
   ],
   "units": [
     182456,
@@ -85,7 +85,7 @@
     42577,
     43768,
     33671,
-    16152
+    16282
   ],
   "vendedores": [
     "Allan",
@@ -112,7 +112,7 @@
       234514.08,
       227163.6,
       179492.38,
-      56739.48
+      73806.05
     ],
     "Fabiola": [
       955469.19,
@@ -139,16 +139,16 @@
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3672217.37,
-      "units": 45780,
-      "pct": 42.8,
+      "total": 3689283.94,
+      "units": 45910,
+      "pct": 42.9,
       "topCategory": "HOJAS",
-      "avgPrice": 272.65
+      "avgPrice": 272.95
     },
     "Fabiola": {
       "total": 4903021.75,
       "units": 1485948,
-      "pct": 57.2,
+      "pct": 57.1,
       "topCategory": "PERNO ESTRUCTURAL",
       "avgPrice": 42.08
     }
@@ -157,13 +157,13 @@
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1867232.0,
-        "units": 5369
+        "total": 1874819.58,
+        "units": 5381
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 760935.91,
-        "units": 35280
+        "total": 767237.61,
+        "units": 35382
       },
       {
         "name": "RESORTAJE",
@@ -172,8 +172,8 @@
       },
       {
         "name": "LAÑA",
-        "total": 327112.9,
-        "units": 3323
+        "total": 329217.4,
+        "units": 3331
       },
       {
         "name": "PERNO ESTRUCTURAL",
@@ -182,8 +182,8 @@
       },
       {
         "name": "PERNO",
-        "total": 62913.85,
-        "units": 424
+        "total": 63986.64,
+        "units": 432
       },
       {
         "name": "BALANCIN",
@@ -234,11 +234,11 @@
       }
     ]
   },
-  "grandTotal": 8575239.12,
-  "grandUnits": 1531728,
-  "avgPrice": 5.6,
+  "grandTotal": 8592305.69,
+  "grandUnits": 1531858,
+  "avgPrice": 5.61,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1357410,
+  "topCategoryUnits": 1357512,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
@@ -542,11 +542,11 @@
     },
     {
       "month": "Diciembre 2026",
-      "total": 241834.81,
-      "units": 16152,
-      "daily": 7801.12,
+      "total": 258901.38,
+      "units": 16282,
+      "daily": 8351.66,
       "byVendor": {
-        "Allan": 56739.48,
+        "Allan": 73806.05,
         "Fabiola": 185095.33
       },
       "topValueProduct": "PERNO S/MUESTRA",
