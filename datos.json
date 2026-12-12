@@ -63,7 +63,7 @@
     545992.87,
     499392.71,
     322348.97,
-    258901.38
+    264653.25
   ],
   "units": [
     182456,
@@ -85,7 +85,7 @@
     42577,
     43768,
     33671,
-    16282
+    16838
   ],
   "vendedores": [
     "Allan",
@@ -112,7 +112,7 @@
       234514.08,
       227163.6,
       179492.38,
-      73806.05
+      76960.84
     ],
     "Fabiola": [
       955469.19,
@@ -134,36 +134,36 @@
       311478.79,
       272229.11,
       142856.59,
-      185095.33
+      187692.41
     ]
   },
   "vendedorSummary": {
     "Allan": {
-      "total": 3689283.94,
-      "units": 45910,
+      "total": 3692438.73,
+      "units": 45998,
       "pct": 42.9,
       "topCategory": "HOJAS",
-      "avgPrice": 272.95
+      "avgPrice": 272.65
     },
     "Fabiola": {
-      "total": 4903021.75,
-      "units": 1485948,
+      "total": 4905618.83,
+      "units": 1486416,
       "pct": 57.1,
       "topCategory": "PERNO ESTRUCTURAL",
-      "avgPrice": 42.08
+      "avgPrice": 42.03
     }
   },
   "vendedorCategories": {
     "Allan": [
       {
         "name": "HOJAS",
-        "total": 1874819.58,
-        "units": 5381
+        "total": 1876414.22,
+        "units": 5389
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 767237.61,
-        "units": 35382
+        "total": 768797.76,
+        "units": 35462
       },
       {
         "name": "RESORTAJE",
@@ -199,13 +199,13 @@
     "Fabiola": [
       {
         "name": "PERNO ESTRUCTURAL",
-        "total": 2304239.5,
-        "units": 39622
+        "total": 2305816.94,
+        "units": 39678
       },
       {
         "name": "TORNILLO CENTRO",
-        "total": 2090437.91,
-        "units": 1322130
+        "total": 2091457.55,
+        "units": 1322542
       },
       {
         "name": "TORNILLERIA Y FERRETERIA",
@@ -234,15 +234,15 @@
       }
     ]
   },
-  "grandTotal": 8592305.69,
-  "grandUnits": 1531858,
+  "grandTotal": 8598057.56,
+  "grandUnits": 1532414,
   "avgPrice": 5.61,
   "topCategory": "TORNILLO CENTRO",
-  "topCategoryUnits": 1357512,
+  "topCategoryUnits": 1358004,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 2368119.68
+      "val": 2369697.12
     },
     {
       "name": "TOR. HEX. A325 3/4 X 2.1/2",
@@ -250,7 +250,7 @@
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 209713.38
+      "val": 209919.46
     },
     {
       "name": "RESORTE C. TOYOTA HILUX REVO 3H + 2 AUX (1 RB-660 + 2 SP-1601)",
@@ -542,17 +542,17 @@
     },
     {
       "month": "Diciembre 2026",
-      "total": 258901.38,
-      "units": 16282,
-      "daily": 8351.66,
+      "total": 264653.25,
+      "units": 16838,
+      "daily": 8537.2,
       "byVendor": {
-        "Allan": 73806.05,
-        "Fabiola": 185095.33
+        "Allan": 76960.84,
+        "Fabiola": 187692.41
       },
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 114024.63,
+      "topValueTotal": 115602.07,
       "topUnitsProduct": "TUERCA HEX. A325 3/4",
-      "topUnitsQty": 2416
+      "topUnitsQty": 2472
     }
   ],
   "bestMonth": "Mayo 2025",
